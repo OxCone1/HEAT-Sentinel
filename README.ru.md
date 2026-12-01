@@ -35,6 +35,7 @@ HEAT Sentinel работает и на Linux, для игроков, запус�
 | Файл | Размер | SHA-256 |
 |------|------|------|
 | [`HEAT.Sentinel_3.4.0_amd64.AppImage`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_amd64.AppImage) (обновляется сама) | 264.4 MB | `3734bc38e2853fd792f0db255cc3aaf8f82d15892941e218087ebd81c0d0e70a` |
+| [`HEAT.Sentinel_3.4.0_amd64.deb`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_amd64.deb) (обновляется через менеджер пакетов) | 306.2 MB | `0839bce4880afe6b6b11babb842df0689fb3022cc644ff3548cde6fe21b6d7dd` |
 <!-- LINUX-RU:END -->
 
 Каждый релиз собирается через GitHub Actions и проверяется на VirusTotal, а обновления подписаны. Windows SmartScreen предупредит об установщике, потому что у него нет цифровой подписи: "Подробнее", затем "Выполнить в любом случае". [Почему так и как проверить сборку самому](docs/ru/security-and-privacy.md).

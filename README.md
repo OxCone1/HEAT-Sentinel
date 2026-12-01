@@ -35,6 +35,7 @@ HEAT Sentinel also runs on Linux, for players who run the game through Proton. C
 | File | Size | SHA-256 |
 |------|------|------|
 | [`HEAT.Sentinel_3.4.0_amd64.AppImage`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_amd64.AppImage) (updates itself) | 264.4 MB | `3734bc38e2853fd792f0db255cc3aaf8f82d15892941e218087ebd81c0d0e70a` |
+| [`HEAT.Sentinel_3.4.0_amd64.deb`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_amd64.deb) (updates through your package manager) | 306.2 MB | `0839bce4880afe6b6b11babb842df0689fb3022cc644ff3548cde6fe21b6d7dd` |
 <!-- LINUX-EN:END -->
 
 Every release is built by GitHub Actions and scanned on VirusTotal, and updates are signed. Windows SmartScreen will warn about the installer because it is not code-signed: "More info", then "Run anyway". [Why, and how to check a build yourself](docs/security-and-privacy.md).
