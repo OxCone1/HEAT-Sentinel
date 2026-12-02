@@ -183,6 +183,19 @@
       "size": 783352,
       "modes": [],
       "radar_only": true
+    },
+    {
+      "map_id": "11_railgun",
+      "display_name": "Railgun",
+      "version": 1,
+      "gen": 1,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/11_railgun.v1.hpak",
+      "sha256": "324cc7c71e8b37eb608ae1b9a2462057afe4791a7417564eb15d80b3a4208883",
+      "size": 3689397,
+      "modes": [
+        "conquest",
+        "killconfirm"
+      ]
     }
   ]
 }
