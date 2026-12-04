@@ -30,12 +30,12 @@ HEAT Sentinel -- мод для **World of Tanks: HEAT**, который рабо
 HEAT Sentinel работает и на Linux, для игроков, запускающих игру через Proton. Выберите AppImage, который обновляется сам, или .deb, который обновляется через менеджер пакетов. Сборка новой версии для Linux выходит вскоре после сборки для Windows.
 
 <!-- LINUX-RU:START -->
-**Последняя сборка для Linux:** [v3.4.0](https://github.com/OxCone1/HEAT-Sentinel/releases/tag/v3.4.0)
+**Последняя сборка для Linux:** [v3.4.1](https://github.com/OxCone1/HEAT-Sentinel/releases/tag/v3.4.1)
 
 | Файл | Размер | SHA-256 |
 |------|------|------|
-| [`HEAT.Sentinel_3.4.0_amd64.AppImage`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_amd64.AppImage) (обновляется сама) | 264.4 MB | `3734bc38e2853fd792f0db255cc3aaf8f82d15892941e218087ebd81c0d0e70a` |
-| [`HEAT.Sentinel_3.4.0_amd64.deb`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_amd64.deb) (обновляется через менеджер пакетов) | 306.2 MB | `0839bce4880afe6b6b11babb842df0689fb3022cc644ff3548cde6fe21b6d7dd` |
+| [`HEAT.Sentinel_3.4.1_amd64.AppImage`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.1/HEAT.Sentinel_3.4.1_amd64.AppImage) (обновляется сама) | 264.7 MB | `ac5ccd1d68cfb2f784d3a36fd3f0f3731d51904e1ffae3b81de89b654368968e` |
+| [`HEAT.Sentinel_3.4.1_amd64.deb`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.1/HEAT.Sentinel_3.4.1_amd64.deb) (обновляется через менеджер пакетов) | 306.6 MB | `9fb3fdcacc6dfd38b9d0d0a0010704b8803cd6f5ccca48123146a51a34acfac4` |
 <!-- LINUX-RU:END -->
 
 Каждый релиз собирается через GitHub Actions и проверяется на VirusTotal, а обновления подписаны. Windows SmartScreen предупредит об установщике, потому что у него нет цифровой подписи: "Подробнее", затем "Выполнить в любом случае". [Почему так и как проверить сборку самому](docs/ru/security-and-privacy.md).
