@@ -15,14 +15,14 @@ HEAT Sentinel is a mod for **World of Tanks: HEAT** that runs next to the game. 
 ## Download
 
 <!-- RELEASE-EN:START -->
-[![Download HEAT Sentinel](https://img.shields.io/badge/Download-HEAT%20Sentinel%20v3.4.0-0a0a0a?style=for-the-badge&logo=github)](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_x64-setup.exe)
+[![Download HEAT Sentinel](https://img.shields.io/badge/Download-HEAT%20Sentinel%20v3.4.1-0a0a0a?style=for-the-badge&logo=github)](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.1/HEAT.Sentinel_3.4.1_x64-setup.exe)
 
-**Latest release:** [v3.4.0](https://github.com/OxCone1/HEAT-Sentinel/releases/tag/v3.4.0) -- published 2026-12-01
+**Latest release:** [v3.4.1](https://github.com/OxCone1/HEAT-Sentinel/releases/tag/v3.4.1) -- published 2026-12-04
 
 | File | Size | VirusTotal report |
 |------|------|------|
-| [`HEAT.Sentinel_3.4.0_x64-setup.exe`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.0/HEAT.Sentinel_3.4.0_x64-setup.exe) (app installer) | 164.9 MB | [View scan](https://www.virustotal.com/gui/file/d100b7eac6fce8aae724183d92480af6e4685e78ecfb9479a6391f2d9ee45944) |
-| `heat-capture.exe` (capture/watcher engine, bundled inside the installer) | 38.3 MB | [View scan](https://www.virustotal.com/gui/file/e42dd893bf88faee0263fddaeca5b7d04c9003cfdced836922108a1ffd21ac99) |
+| [`HEAT.Sentinel_3.4.1_x64-setup.exe`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.1/HEAT.Sentinel_3.4.1_x64-setup.exe) (app installer) | 165.2 MB | [View scan](https://www.virustotal.com/gui/file/9186b0d52689ef7fa6fd90bf4e0254343881fae29b6f17a3c61c487e9bd3a694) |
+| `heat-capture.exe` (capture/watcher engine, bundled inside the installer) | 38.5 MB | [View scan](https://www.virustotal.com/gui/file/43dda71d7b81cecb354be53390966750bcd9771fe5c701151d64842e3f3885d9) |
 <!-- RELEASE-EN:END -->
 
 ### Linux
