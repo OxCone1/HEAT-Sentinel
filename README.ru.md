@@ -15,14 +15,14 @@ HEAT Sentinel -- мод для **World of Tanks: HEAT**, который рабо
 ## Скачать
 
 <!-- RELEASE-RU:START -->
-[![Скачать HEAT Sentinel](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-HEAT%20Sentinel%20v3.4.2-0a0a0a?style=for-the-badge&logo=github)](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.2/HEAT.Sentinel_3.4.2_x64-setup.exe)
+[![Скачать HEAT Sentinel](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-HEAT%20Sentinel%20v3.5.0-0a0a0a?style=for-the-badge&logo=github)](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.5.0/HEAT.Sentinel_3.5.0_x64-setup.exe)
 
-**Последний релиз:** [v3.4.2](https://github.com/OxCone1/HEAT-Sentinel/releases/tag/v3.4.2) -- опубликован 2026-12-10
+**Последний релиз:** [v3.5.0](https://github.com/OxCone1/HEAT-Sentinel/releases/tag/v3.5.0) -- опубликован 2026-12-18
 
 | Файл | Размер | Отчёт VirusTotal |
 |------|------|------|
-| [`HEAT.Sentinel_3.4.2_x64-setup.exe`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.4.2/HEAT.Sentinel_3.4.2_x64-setup.exe) (установщик приложения) | 165.3 MB | [Открыть отчёт](https://www.virustotal.com/gui/file/d99f623e0cc92be31dcc6880f5733008f36dbb774c721a8cacbf455a5042d110) |
-| `heat-capture.exe` (движок захвата, встроен в установщик) | 38.6 MB | [Открыть отчёт](https://www.virustotal.com/gui/file/1a99a94fee436147cc0963bd44dfaaac7d8b0172e0a8cbc296c1d81af55e96f5) |
+| [`HEAT.Sentinel_3.5.0_x64-setup.exe`](https://github.com/OxCone1/HEAT-Sentinel/releases/download/v3.5.0/HEAT.Sentinel_3.5.0_x64-setup.exe) (установщик приложения) | 166.4 MB | [Открыть отчёт](https://www.virustotal.com/gui/file/41d54cfba18e788099024a13091c9dddd2e3bd8aaedff61b68a30d04b7801a51) |
+| `heat-capture.exe` (движок захвата, встроен в установщик) | 38.8 MB | [Открыть отчёт](https://www.virustotal.com/gui/file/785d85deb2ca7bb316a32cc0d513c9106f21e518dd4d43c84d81a9d2fcb7b93d) |
 <!-- RELEASE-RU:END -->
 
 ### Linux
