@@ -106,7 +106,7 @@ The app contains links to GitHub, the community Discord server, Twitch and donat
 
 ### 4.7 Feature availability
 
-At startup and about every five minutes while running, Sentinel requests the same small configuration file for everyone over HTTPS from `sentinel.oxcone.com`, hosted by Cloudflare. This lets the developer temporarily disable individual features. If the check fails, Sentinel uses its built-in defaults. Your saved settings stay on your device.
+At startup and about once an hour while running, Sentinel requests the same small configuration file for everyone over HTTPS from `sentinel.oxcone.com`, hosted by Cloudflare. This lets the developer temporarily disable individual features. If the check fails, Sentinel uses its built-in defaults. Your saved settings stay on your device.
 
 The request includes no player or installation ID, battle data, settings or cookies. Cloudflare sees your IP address and standard request metadata, such as the time of the request. The service uses the IP address for rate limiting. Cloudflare may retain connection information for security and service operation under its [privacy policy](https://www.cloudflare.com/privacypolicy/). IP addresses can be personal data. The developer does not maintain a separate log of these requests or use them for analytics.
 
