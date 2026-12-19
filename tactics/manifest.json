@@ -3,11 +3,11 @@
     {
       "map_id": "01_beirut",
       "display_name": "Scarred City",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/01_beirut.v2.hpak",
-      "sha256": "12136d7e663f8c85052ff23e9aa3720f787e03fbb8b7157f341cb716cac3e3ec",
-      "size": 4737735,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/01_beirut.v3.hpak",
+      "sha256": "f706c6b061e86f637d792696c5331c48834735c25de96058e9157ac55cb6d3e9",
+      "size": 4738408,
       "modes": [
         "conquest",
         "conquest20",
@@ -25,11 +25,11 @@
     {
       "map_id": "02_vietnam",
       "display_name": "Blossom Crash",
-      "version": 3,
+      "version": 4,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/02_vietnam.v3.hpak",
-      "sha256": "0e3dcc466bdabbc67ba1561996f5dfb93edfee27aed381180d45d267b8b65a31",
-      "size": 3298366,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/02_vietnam.v4.hpak",
+      "sha256": "ce231337b0b8449bfd2bbf8c0a767e16319c32b996c73e4ce0c1bbc67e5ca494",
+      "size": 3301008,
       "modes": [
         "conquest",
         "conquest20",
@@ -42,11 +42,11 @@
     {
       "map_id": "03_sunstroke",
       "display_name": "Sunstroke",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/03_sunstroke.v2.hpak",
-      "sha256": "a46fa09a423f65014766a673d838d4693d5e529853d20d23fbd51ee97466e647",
-      "size": 4188272,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/03_sunstroke.v3.hpak",
+      "sha256": "1031937609c31be184c02a8d6b8df768a74276d3f279ee8b3c8e3b03c915b713",
+      "size": 4190845,
       "modes": [
         "conquest",
         "control",
@@ -57,11 +57,11 @@
     {
       "map_id": "04_nordoko",
       "display_name": "Nord Oko",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/04_nordoko.v2.hpak",
-      "sha256": "b0c26a4f940cd92cc2b7d9e4e44dededa4572b3f3688d42f532aa7830d551059",
-      "size": 4520727,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/04_nordoko.v3.hpak",
+      "sha256": "1c689441df2bce06098b320463e3fd73aaa94eeba843ad6fd29f89deeaed994c",
+      "size": 4518195,
       "modes": [
         "conquest",
         "killconfirm"
@@ -70,11 +70,11 @@
     {
       "map_id": "05_friendshipdam",
       "display_name": "Nexus Dam",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/05_friendshipdam.v2.hpak",
-      "sha256": "47f62f59a5ab71379f15be2ea9313a06fd1b5c8d6aefba91ef553a8744d6549d",
-      "size": 5974545,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/05_friendshipdam.v3.hpak",
+      "sha256": "bad326d0b110a519f9636e33b9c7a76f59c83a3b3e0c2191513c904a9361df37",
+      "size": 5973889,
       "modes": [
         "conquest",
         "hardpoint",
@@ -84,11 +84,11 @@
     {
       "map_id": "06_aircraft_carrier",
       "display_name": "Aircraft Carrier",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/06_aircraft_carrier.v2.hpak",
-      "sha256": "a7a88f0b784b7524b49b71ce52f3af2382b82c698fba5fd89b68926fa63c45a3",
-      "size": 2539338,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/06_aircraft_carrier.v3.hpak",
+      "sha256": "a34fa8534f8055f500dae0a7920c89925c7ca0e08ebccf6d09e573cf2395a4bd",
+      "size": 2539228,
       "modes": [
         "conquest",
         "control",
@@ -99,11 +99,11 @@
     {
       "map_id": "07_projectphoenix",
       "display_name": "Project Phoenix",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/07_projectphoenix.v2.hpak",
-      "sha256": "11fa4e23914bbd30a0edc051b68e28aea84c7d7f71203656e8ffa517b2787af1",
-      "size": 5185903,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/07_projectphoenix.v3.hpak",
+      "sha256": "5459b8ccd0681b2bb0db158e60315916119f94ec61b8f66bb76dab3fdc93385c",
+      "size": 5184109,
       "modes": [
         "conquest",
         "conquest20",
@@ -115,11 +115,11 @@
     {
       "map_id": "08_inferno",
       "display_name": "Inferno One",
-      "version": 3,
+      "version": 4,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/08_inferno.v3.hpak",
-      "sha256": "098571f682d4668e2fb4c37cf044860026d8e8134546ced20a4d4c197d2474ca",
-      "size": 3208535,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/08_inferno.v4.hpak",
+      "sha256": "56cd0bb53eff9efe233def960d2fe729922edd1fa45fad9802dfbb79b9ff1b65",
+      "size": 3207483,
       "modes": [
         "conquest",
         "conquest20",
@@ -131,11 +131,11 @@
     {
       "map_id": "08_inferno_halloween",
       "display_name": "Inferno One",
-      "version": 3,
+      "version": 4,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/08_inferno_halloween.v3.hpak",
-      "sha256": "aebe8cb6f726833c4f8a5bbf61de98d3bb687cc598832ed62e2ad6b6c598fd62",
-      "size": 2760809,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/08_inferno_halloween.v4.hpak",
+      "sha256": "7dc6b2c889cac75a6f6617eb29703ae28084fb54b73ef153224412b5987da704",
+      "size": 2759757,
       "modes": [
         "conquest",
         "hardpoint",
@@ -146,11 +146,11 @@
     {
       "map_id": "09_moonshot",
       "display_name": "Moonshot",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/09_moonshot.v2.hpak",
-      "sha256": "5b0bb23782d5cc68e64118c35a62904a7b013a49fcbc3dab428067342218855e",
-      "size": 4486555,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/09_moonshot.v3.hpak",
+      "sha256": "1e580538709599a78fb32e968f082e40ca6a9d3f070ade257956bfd53cd6c2e8",
+      "size": 4487789,
       "modes": [
         "conquest",
         "hardpoint",
@@ -161,11 +161,11 @@
     {
       "map_id": "10_eden",
       "display_name": "Eden",
-      "version": 2,
+      "version": 3,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/10_eden.v2.hpak",
-      "sha256": "c5ac74f23824a8e3a0256d5a8f7b4ec3dcf45f9b2cd9cac54ccda0b7d55ec3e9",
-      "size": 3232411,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/10_eden.v3.hpak",
+      "sha256": "247f9f17fc8f71cd372eefb0015509e12c9f7210d94aee518646058d20bf3129",
+      "size": 3235761,
       "modes": [
         "conquest",
         "hardpoint",
@@ -187,11 +187,11 @@
     {
       "map_id": "11_railgun",
       "display_name": "Railgun",
-      "version": 1,
+      "version": 2,
       "gen": 1,
-      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/11_railgun.v1.hpak",
-      "sha256": "324cc7c71e8b37eb608ae1b9a2462057afe4791a7417564eb15d80b3a4208883",
-      "size": 3689397,
+      "url": "https://github.com/OxCone1/HEAT-Sentinel/releases/download/tactics-gen1-v1/11_railgun.v2.hpak",
+      "sha256": "6352ebaf10a6b6953fb80b23595c1097c3e2bc9240ba34c9b49ba4ce120adf2b",
+      "size": 3688483,
       "modes": [
         "conquest",
         "killconfirm"
